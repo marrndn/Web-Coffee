@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+body{
+    /*Propiedades: valor*/
+    background-color: #FFF8EC; /*color al fondo*/
+    color:#546B41;/*color a a la letra*/
+    font-family:Arial, Helvetica, sans-serif; /*fuente a la letra*/
+
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal; /*indica el grosor de la letra*/
+    font-style: normal;
+    font-size: 20px;
+    margin: 40px;
+    
+}
+
+header{ 
+    background-color: #99AD7A;
+    /*Header estático
+
+    position: sticky;
+    top: 20px;
+
+    */
+}
+
+h1{
+    text-align: center; /*alineación de la letra*/
+    font-weight: bold;
+    color:#FFF8EC;
+    margin: 0px60px;
+    border: 10px black solid;
+    padding: 30px;
+    
+}
+
+h2{
+    text-align: center;
+    font-weight: bold;
+}
+span{
+    background-color: #99AD7A;
+    font-style: normal;
+    text-decoration: overline underline; /*decoraciones de la letra*/
+}
+/*esto es una clase*/
+.resaltado{
+background-color: #DCCCAC ;
+}
+
+.producto{
+    background-color: #DCCCAC;
+    width: 300px; /*modificación del ancho*/
+    font-family: 'Courier New', Courier, monospace;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 20px;
+    margin: 20px;
+    /*Clase 5*/ /*Alineación de imágen*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Propiedades de sombra*/
+    box-shadow: 12px 10px 26px 5px rgba(0,0,0,0.84);
+    -webkit-box-shadow: 12px 10px 26px 5px rgba(0,0,0,0.84);
+    -moz-box-shadow: 12px 10px 26px 5px rgba(0,0,0,0.84);
+}
+
+.botonver{
+    background-color: #546B41;
+    width: 300px;
+    height: 30px;
+    border-radius: 20px;
+
+}
+
+.Contenedorproducto{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.contenedorubicacion{
+    display: flex;
+    justify-content: space-evenly;
+}
+.divinfoubicacion{
+    width: 600px;
+}
+.navegación{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.link{
+    background-color: #546B41;
+    color: #DCCCAC;
+    margin: 20px;
+    padding: 15px 5px;
+    border-radius: 15px;
+    text-decoration: none;
+    box-shadow: 3px 4px 48px -4px rgba(58,76,42,0.84);
+    -webkit-box-shadow: 3px 4px 48px -4px rgba(58,76,42,0.84);
+    -moz-box-shadow: 3px 4px 48px -4px rgba(58,76,42,0.84);
+}
+
+/*Clase 6*/
+footer{
+    background-color: #99AD7A;
+    color: #546B41;
+    /*propiedades para centrar en footer*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    padding-bottom: 20px;
+}
+
+.redes{
+    /*propiedades para separar logos*/
+    display: flex;
+    justify-content:center;
+    width: 250px;
+}
+
+@media(max-width: 1000px){
+    .Contenedorproducto{
+        flex-wrap: wrap;
+    }
+}
+@media(max-width: 567px){
+    .contenedorubicacion{
+        flex-wrap: wrap
+    }
+}

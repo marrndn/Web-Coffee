@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Clase 3 - Etiqueta semánticas </title>
+    <link rel="stylesheet" href="./estilo/estilo.css">
+</head>
+
+<body>
+    <!-- Encabezado o inicio de la web -->
+    <header>
+        <h1> Coffee ☕🍵 </h1>
+        <!-- Navegación -->
+    </header>
+    <!-- Contenido de la web -->
+    <main>
+        <nav class="navegación">
+            <!-- Generando enlace -->
+            <a class="link" href="https://www.cafemartinez.com">Café Martinez</a>
+            <a class="link" href="https://www.starbucks.com.ar" target="_blank">Starbucks</a>
+
+            <a class="link" href="#Productos">Productos</a>
+            <a class="link" href="#Contacto">Contacto</a>
+            <a class="link" href="#Ubicación">Ubicación</a>
+        </nav>
+        <section>
+            <!-- Agregando imágenes -->
+            <img src="https://huupa.coffee/cdn/shop/articles/Tipos_de_molido-256737_28d1fb02-6ede-42fd-b1aa-20f640475e1e.jpg?v=1774395876"
+                alt="Banner granos de café" width="50%">
+            <img src="https://i.pinimg.com/1200x/c9/c3/3a/c9c33a1344689e3dff43e51dddb572ce.jpg"
+                alt="Banner granos de café" width="50%">
+            <img src="./Img/maquina de café.jpg" alt="maquina de café" width="50%">
+        </section>
+
+        <section>
+            <h2 id="Productos"> Nuestros productos </h2>
+
+            <div class="Contenedorproducto">
+
+                <!-- Contenedor -->
+                <div class="producto">
+                    <img src="./Img/cafetera.jpg" alt="cafetera" width="200">
+                    <h3> Cafetera Clásica </h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi quidem velit, laudantium commodi
+                        reprehenderit sapiente odit, earum cupiditate exercitationem alias, omnis dolorem. Fugiat quia,
+                        tempora unde sed provident consequuntur facere.</p>
+                    <button class="botonver"> Ver! </button>
+                </div>
+                <div class="producto">
+                    <img src="./Img/granos.jpg" alt="granos" width="200">
+                    <h3> Granos de cafe </h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi quidem velit, laudantium commodi
+                        reprehenderit sapiente odit, earum cupiditate exercitationem alias, omnis dolorem. Fugiat quia,
+                        tempora unde sed provident consequuntur facere.</p>
+                    <button class="botonver"> Ver! </button>
+                </div>
+                <div class="producto">
+                    <img src="./Img/filtro.jpg" alt="filtros" width="200">
+                    <h3> Filtros de Café </h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sequi quidem velit, laudantium commodi
+                        reprehenderit sapiente odit, earum cupiditate exercitationem alias, omnis dolorem. Fugiat quia,
+                        tempora unde sed provident consequuntur facere.</p>
+                    <button class="botonver"> Ver! </button>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="contenedorubicacion">
+            <div class="divinfoubicacion">
+            <h2 id="Ubicación"> Ubicación del lugar </h2>
+            <p><span class="resaltado">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</span>Assumenda ex et
+                deserunt voluptatibus obcaecati eius molestiae, id exercitationem quod, numquam enim voluptatem. <span>
+                    Maxime doloribus suscipit soluta temporibus veritatis nulla obcaecati!</span></p>
+            </div>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.851263059872!2d-58.394554524260585!3d-34.582629872961896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccbbe57694af1%3A0x3be62989f4e4adcf!2sFacultad%20de%20Derecho%20(UBA)!5e0!3m2!1ses!2sar!4v1776379018250!5m2!1ses!2sar"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+    <!-- Final de la web -->
+    <footer>
+        <p> Desarrollado por Mar</p>
+        <div class="redes">
+            <a href="https://www.instagram.com/?hl=es" target="_blank">
+                <img src="./Img/instagram.png" alt="Logo de instagram" width="30px">
+            </a>
+        </div>
+    </footer>
+</body>
+
+</html>
